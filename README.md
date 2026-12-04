@@ -37,7 +37,7 @@ git clone https://github.com/SnegOwo/SuperPower-PiP.git
 3. Click **Load unpacked** and select the cloned folder
 4. Pin the ⚡ icon to the toolbar
 
-There is no build step and no dependency: plain JavaScript, HTML, CSS and JSON. Reload the extension from `chrome://extensions` after editing.
+There is no build step and no dependencies: plain JavaScript, HTML, CSS and JSON. Reload the extension from `chrome://extensions` after editing.
 
 ## 🕹️ Usage
 
